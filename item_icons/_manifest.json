@@ -1,0 +1,5600 @@
+[
+ {
+  "id": 0,
+  "name": "Shaky Hands",
+  "icon": "0000_Shaky Hands.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 1,
+  "name": "Ki'ushapo's Striker",
+  "icon": "0001_Ki_ushapo_s Striker.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 2,
+  "name": "Te-Waza of Self Infliction",
+  "icon": "0002_Te-Waza of Self Infliction.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 3,
+  "name": "Te-Waza of Infliction",
+  "icon": "0003_Te-Waza of Infliction.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 4,
+  "name": "Te-Waza of Pain",
+  "icon": "0004_Te-Waza of Pain.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 5,
+  "name": "Te-Waza of Fire",
+  "icon": "0005_Te-Waza of Fire.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 6,
+  "name": "Te-Waza of Ice",
+  "icon": "0006_Te-Waza of Ice.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 7,
+  "name": "Te-Waza of Demise",
+  "icon": "0007_Te-Waza of Demise.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 8,
+  "name": "Te-Waza of Speed",
+  "icon": "0008_Te-Waza of Speed.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 9,
+  "name": "Te-Waza of Contamination",
+  "icon": "0009_Te-Waza of Contamination.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 10,
+  "name": "Te-Waza of Dissolution",
+  "icon": "0010_Te-Waza of Dissolution.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 11,
+  "name": "Executing Te-Waza",
+  "icon": "0011_Executing Te-Waza.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 12,
+  "name": "Te-Waza of Crushing",
+  "icon": "0012_Te-Waza of Crushing.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 13,
+  "name": "Te-Waza of the Soul",
+  "icon": "0013_Te-Waza of the Soul.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 14,
+  "name": "Ninja Te-Waza",
+  "icon": "0014_Ninja Te-Waza.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 15,
+  "name": "Assassin's Te-Waza",
+  "icon": "0015_Assassin_s Te-Waza.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 16,
+  "name": "Te-Waza of Balance",
+  "icon": "0016_Te-Waza of Balance.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 17,
+  "name": "Te-Waza of Retaliation",
+  "icon": "0017_Te-Waza of Retaliation.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 18,
+  "name": "Bronze Dagger",
+  "icon": "0018_Bronze Dagger.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 19,
+  "name": "Dagger of Stealth",
+  "icon": "0019_Dagger of Stealth.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 20,
+  "name": "Bone Dagger",
+  "icon": "0020_Bone Dagger.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 21,
+  "name": "Iron Dagger",
+  "icon": "0021_Iron Dagger.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 22,
+  "name": "Lethe Dagger",
+  "icon": "0022_Lethe Dagger.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 23,
+  "name": "Blade of Sacrifice",
+  "icon": "0023_Blade of Sacrifice.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 24,
+  "name": "Steel Dagger",
+  "icon": "0024_Steel Dagger.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 25,
+  "name": "Burning Blade",
+  "icon": "0025_Burning Blade.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 26,
+  "name": "Dagger of the Bat",
+  "icon": "0026_Dagger of the Bat.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 27,
+  "name": "Adamantite Dagger",
+  "icon": "0027_Adamantite Dagger.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 28,
+  "name": "Poison Dagger",
+  "icon": "0028_Poison Dagger.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 29,
+  "name": "Dagger of She'tal",
+  "icon": "0029_Dagger of She_tal.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 30,
+  "name": "Mythinite Dagger",
+  "icon": "0030_Mythinite Dagger.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 31,
+  "name": "Dagger of Jagoni",
+  "icon": "0031_Dagger of Jagoni.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 32,
+  "name": "Dagger of Ice",
+  "icon": "0032_Dagger of Ice.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 33,
+  "name": "Shadow's Blade",
+  "icon": "0033_Shadow_s Blade.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 34,
+  "name": "Dagger of the Ne'tal",
+  "icon": "0034_Dagger of the Ne_tal.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 35,
+  "name": "Dagger of Frost",
+  "icon": "0035_Dagger of Frost.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 36,
+  "name": "Dagger of Wizardry",
+  "icon": "0036_Dagger of Wizardry.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 37,
+  "name": "Drakul's Fang",
+  "icon": "0037_Drakul_s Fang.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 38,
+  "name": "Sabre Blade",
+  "icon": "0038_Sabre Blade.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 39,
+  "name": "Demon's Fang",
+  "icon": "0039_Demon_s Fang.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 40,
+  "name": "Masterblade",
+  "icon": "0040_Masterblade.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 41,
+  "name": "Maec's Stiletto",
+  "icon": "0041_Maec_s Stiletto.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 42,
+  "name": "Orius's Blade",
+  "icon": "0042_Orius_s Blade.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 43,
+  "name": "Iosaz's Enchanted Blade",
+  "icon": "0043_Iosaz_s Enchanted Blade.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 44,
+  "name": "Runic Dagger",
+  "icon": "0044_Runic Dagger.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 45,
+  "name": "Lightslicer",
+  "icon": "0045_Lightslicer.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 46,
+  "name": "Dragon's Fang",
+  "icon": "0046_Dragon_s Fang.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 47,
+  "name": "Blade of Souls",
+  "icon": "0047_Blade of Souls.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 48,
+  "name": "Cross of Redemption",
+  "icon": "0048_Cross of Redemption.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 49,
+  "name": "Silver Cross",
+  "icon": "0049_Silver Cross.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 50,
+  "name": "Cross of Clairvoyance",
+  "icon": "0050_Cross of Clairvoyance.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 51,
+  "name": "Cross of Light",
+  "icon": "0051_Cross of Light.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 52,
+  "name": "Cross of Life",
+  "icon": "0052_Cross of Life.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 53,
+  "name": "Cross of Domination",
+  "icon": "0053_Cross of Domination.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 54,
+  "name": "Defiled Cross",
+  "icon": "0054_Defiled Cross.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 55,
+  "name": "Cross of Fury",
+  "icon": "0055_Cross of Fury.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 56,
+  "name": "Cross of Hope",
+  "icon": "0056_Cross of Hope.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 57,
+  "name": "Cross of the Fallen",
+  "icon": "0057_Cross of the Fallen.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 58,
+  "name": "Cross of Requnix",
+  "icon": "0058_Cross of Requnix.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 59,
+  "name": "Aurora's Cross",
+  "icon": "0059_Aurora_s Cross.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 60,
+  "name": "Bronze Sword",
+  "icon": "0060_Bronze Sword.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 61,
+  "name": "Sword of the Winds",
+  "icon": "0061_Sword of the Winds.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 62,
+  "name": "Iron Sword",
+  "icon": "0062_Iron Sword.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 63,
+  "name": "Backlash Sword",
+  "icon": "0063_Backlash Sword.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 64,
+  "name": "Thief Sword",
+  "icon": "0064_Thief Sword.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 65,
+  "name": "Katana",
+  "icon": "0065_Katana.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 66,
+  "name": "Cutlass",
+  "icon": "0066_Cutlass.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 67,
+  "name": "Wicked Blade",
+  "icon": "0067_Wicked Blade.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 68,
+  "name": "Crystal Sword",
+  "icon": "0068_Crystal Sword.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 69,
+  "name": "Steel Sword",
+  "icon": "0069_Steel Sword.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 70,
+  "name": "Orcish Blade",
+  "icon": "0070_Orcish Blade.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 71,
+  "name": "Kurath's Sword",
+  "icon": "0071_Kurath_s Sword.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 72,
+  "name": "Ravager",
+  "icon": "0072_Ravager.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 73,
+  "name": "Adamantite Sword",
+  "icon": "0073_Adamantite Sword.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 74,
+  "name": "Burgens Blade",
+  "icon": "0074_Burgens Blade.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 75,
+  "name": "Cold Iron Blade",
+  "icon": "0075_Cold Iron Blade.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 76,
+  "name": "Mythinite Sword",
+  "icon": "0076_Mythinite Sword.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 77,
+  "name": "Conquerer",
+  "icon": "0077_Conquerer.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 78,
+  "name": "Sword of Decapitation",
+  "icon": "0078_Sword of Decapitation.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 79,
+  "name": "Menghus",
+  "icon": "0079_Menghus.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 80,
+  "name": "Flaming Sword",
+  "icon": "0080_Flaming Sword.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 81,
+  "name": "Ripper",
+  "icon": "0081_Ripper.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 82,
+  "name": "Holy Sword",
+  "icon": "0082_Holy Sword.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 83,
+  "name": "Murdering Blade",
+  "icon": "0083_Murdering Blade.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 84,
+  "name": "Toxic Rapier",
+  "icon": "0084_Toxic Rapier.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 85,
+  "name": "Sword of Domination",
+  "icon": "0085_Sword of Domination.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 86,
+  "name": "Vorpal Blade",
+  "icon": "0086_Vorpal Blade.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 87,
+  "name": "Blade Gerong",
+  "icon": "0087_Blade Gerong.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 88,
+  "name": "DragonSlayer",
+  "icon": "0088_DragonSlayer.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 89,
+  "name": "Zathros's Wrath",
+  "icon": "0089_Zathros_s Wrath.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 90,
+  "name": "Engraved Blade",
+  "icon": "0090_Engraved Blade.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 91,
+  "name": "Irial's Blade",
+  "icon": "0091_Irial_s Blade.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 92,
+  "name": "Iriul's Blade",
+  "icon": "0092_Iriul_s Blade.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 93,
+  "name": "Assassin's Blade",
+  "icon": "0093_Assassin_s Blade.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 94,
+  "name": "Blade of Elemental Fire",
+  "icon": "0094_Blade of Elemental Fire.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 95,
+  "name": "Blade of the Moon",
+  "icon": "0095_Blade of the Moon.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 96,
+  "name": "Blade of Elemental Lightning",
+  "icon": "0096_Blade of Elemental Lightning.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 97,
+  "name": "Blade of Elemental Ice",
+  "icon": "0097_Blade of Elemental Ice.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 98,
+  "name": "Sword of Battle",
+  "icon": "0098_Sword of Battle.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 99,
+  "name": "Aloric's Claymore",
+  "icon": "0099_Aloric_s Claymore.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 100,
+  "name": "Blade of Thunder",
+  "icon": "0100_Blade of Thunder.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 101,
+  "name": "Destroyer",
+  "icon": "0101_Destroyer.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 102,
+  "name": "Roland's Blade",
+  "icon": "0102_Roland_s Blade.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 103,
+  "name": "Angel Sword",
+  "icon": "0103_Angel Sword.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 104,
+  "name": "Sword of Flames",
+  "icon": "0104_Sword of Flames.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 106,
+  "name": "Pine Staff",
+  "icon": "0106_Pine Staff.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 107,
+  "name": "Oak Staff",
+  "icon": "0107_Oak Staff.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 108,
+  "name": "Gordu Staff",
+  "icon": "0108_Gordu Staff.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 109,
+  "name": "Staff of Alton",
+  "icon": "0109_Staff of Alton.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 110,
+  "name": "Iron-shod Staff",
+  "icon": "0110_Iron-shod Staff.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 111,
+  "name": "Apprentice's Staff",
+  "icon": "0111_Apprentice_s Staff.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 112,
+  "name": "Staff of Electrocution",
+  "icon": "0112_Staff of Electrocution.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 113,
+  "name": "Staff of Striking",
+  "icon": "0113_Staff of Striking.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 114,
+  "name": "Mythinite-shod Staff",
+  "icon": "0114_Mythinite-shod Staff.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 115,
+  "name": "Staff of Flaming Death",
+  "icon": "0115_Staff of Flaming Death.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 116,
+  "name": "Staff of Chaos",
+  "icon": "0116_Staff of Chaos.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 117,
+  "name": "Staff of Helarno",
+  "icon": "0117_Staff of Helarno.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 118,
+  "name": "Runic Staff",
+  "icon": "0118_Runic Staff.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 119,
+  "name": "Xarolith's Staff",
+  "icon": "0119_Xarolith_s Staff.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 120,
+  "name": "Lich's Bone Stave",
+  "icon": "0120_Lich_s Bone Stave.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 121,
+  "name": "Staff of Destruction",
+  "icon": "0121_Staff of Destruction.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 122,
+  "name": "Dragon Staff",
+  "icon": "0122_Dragon Staff.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 123,
+  "name": "Bronze Mace",
+  "icon": "0123_Bronze Mace.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 124,
+  "name": "Torch",
+  "icon": "0124_Torch.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 125,
+  "name": "Teapot Mace",
+  "icon": "0125_Teapot Mace.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 126,
+  "name": "Mace of Kordul",
+  "icon": "0126_Mace of Kordul.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 127,
+  "name": "Iron Mace",
+  "icon": "0127_Iron Mace.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 128,
+  "name": "Steel Mace",
+  "icon": "0128_Steel Mace.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 129,
+  "name": "Adamantite Mace",
+  "icon": "0129_Adamantite Mace.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 130,
+  "name": "Mythinite Mace",
+  "icon": "0130_Mythinite Mace.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 131,
+  "name": "Massive Mace",
+  "icon": "0131_Massive Mace.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 132,
+  "name": "Mace of Dispelling",
+  "icon": "0132_Mace of Dispelling.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 133,
+  "name": "Crusher",
+  "icon": "0133_Crusher.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 134,
+  "name": "Erian's Smasher",
+  "icon": "0134_Erian_s Smasher.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 135,
+  "name": "Wanderer's Cudgel",
+  "icon": "0135_Wanderer_s Cudgel.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 136,
+  "name": "Gatesmasher",
+  "icon": "0136_Gatesmasher.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 137,
+  "name": "Runed Mace",
+  "icon": "0137_Runed Mace.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 138,
+  "name": "Warlord's Mace",
+  "icon": "0138_Warlord_s Mace.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 139,
+  "name": "Bronze Battle Axe",
+  "icon": "0139_Bronze Battle Axe.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 140,
+  "name": "Axe of the Blackguard",
+  "icon": "0140_Axe of the Blackguard.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 141,
+  "name": "Iron Battle Axe",
+  "icon": "0141_Iron Battle Axe.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 142,
+  "name": "Steel Battle Axe",
+  "icon": "0142_Steel Battle Axe.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 143,
+  "name": "Delvar's War Axe",
+  "icon": "0143_Delvar_s War Axe.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 144,
+  "name": "Adamantite Battle Axe",
+  "icon": "0144_Adamantite Battle Axe.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 145,
+  "name": "Woodsman's Axe",
+  "icon": "0145_Woodsman_s Axe.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 146,
+  "name": "Lead Axe",
+  "icon": "0146_Lead Axe.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 147,
+  "name": "Axe of Infliction",
+  "icon": "0147_Axe of Infliction.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 148,
+  "name": "Mythinite Battle Axe",
+  "icon": "0148_Mythinite Battle Axe.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 149,
+  "name": "Axe of Power",
+  "icon": "0149_Axe of Power.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 150,
+  "name": "Ulosh's Rage",
+  "icon": "0150_Ulosh_s Rage.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 151,
+  "name": "Fleshbiter",
+  "icon": "0151_Fleshbiter.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 152,
+  "name": "Axe of Agony",
+  "icon": "0152_Axe of Agony.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 154,
+  "name": "Axe of Darkness",
+  "icon": "0154_Axe of Darkness.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 156,
+  "name": "Ancient Dwarven Axe",
+  "icon": "0156_Ancient Dwarven Axe.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 157,
+  "name": "War Axe of Sen",
+  "icon": "0157_War Axe of Sen.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 158,
+  "name": "Iron Hammer",
+  "icon": "0158_Iron Hammer.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 159,
+  "name": "War Hammer",
+  "icon": "0159_War Hammer.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 160,
+  "name": "The Smasher",
+  "icon": "0160_The Smasher.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 161,
+  "name": "Blacksmith's Sledge",
+  "icon": "0161_Blacksmith_s Sledge.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 162,
+  "name": "Lead Hammer",
+  "icon": "0162_Lead Hammer.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 163,
+  "name": "Landria's Hammer",
+  "icon": "0163_Landria_s Hammer.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 164,
+  "name": "Dwarven Hammer",
+  "icon": "0164_Dwarven Hammer.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 165,
+  "name": "Giant King's Maul",
+  "icon": "0165_Giant King_s Maul.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 166,
+  "name": "Hammer of Burning Fury",
+  "icon": "0166_Hammer of Burning Fury.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 167,
+  "name": "Hammer of the Earth",
+  "icon": "0167_Hammer of the Earth.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 168,
+  "name": "Hammer of O'landra",
+  "icon": "0168_Hammer of O_landra.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 169,
+  "name": "Leather Armor",
+  "icon": "0169_Leather Armor.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 170,
+  "name": "Padded Leather Armor",
+  "icon": "0170_Padded Leather Armor.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 171,
+  "name": "Feather Leather Armor",
+  "icon": "0171_Feather Leather Armor.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 172,
+  "name": "Suede Leather Armor",
+  "icon": "0172_Suede Leather Armor.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 173,
+  "name": "Studded Leather Armor",
+  "icon": "0173_Studded Leather Armor.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 174,
+  "name": "Goblin Hide",
+  "icon": "0174_Goblin Hide.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 175,
+  "name": "Leathers of Asphyxiation",
+  "icon": "0175_Leathers of Asphyxiation.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 176,
+  "name": "Cuirboulli Armor",
+  "icon": "0176_Cuirboulli Armor.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 177,
+  "name": "Plated Cuirboulli",
+  "icon": "0177_Plated Cuirboulli.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 178,
+  "name": "Ulosh's Hides",
+  "icon": "0178_Ulosh_s Hides.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 179,
+  "name": "Maec's Dark Covering",
+  "icon": "0179_Maec_s Dark Covering.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 180,
+  "name": "Xarolith's Leathers",
+  "icon": "0180_Xarolith_s Leathers.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 181,
+  "name": "Iosaz's Runic Leather",
+  "icon": "0181_Iosaz_s Runic Leather.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 182,
+  "name": "Orius's Leather Suit",
+  "icon": "0182_Orius_s Leather Suit.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 183,
+  "name": "Erian's Protective Travel Suit",
+  "icon": "0183_Erian_s Protective Travel Suit.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 185,
+  "name": "Ki'ushapo's Suit",
+  "icon": "0185_Ki_ushapo_s Suit.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 186,
+  "name": "Zathros's War Hide",
+  "icon": "0186_Zathros_s War Hide.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 187,
+  "name": "Armor of Stealth",
+  "icon": "0187_Armor of Stealth.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 188,
+  "name": "Drake Leather Armor",
+  "icon": "0188_Drake Leather Armor.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 189,
+  "name": "Magician's Armor",
+  "icon": "0189_Magician_s Armor.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 190,
+  "name": "Darkagon's Moult",
+  "icon": "0190_Darkagon_s Moult.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 191,
+  "name": "Bronze Chain Mail",
+  "icon": "0191_Bronze Chain Mail.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 192,
+  "name": "Iron Chain Mail",
+  "icon": "0192_Iron Chain Mail.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 193,
+  "name": "Black Chain Mail",
+  "icon": "0193_Black Chain Mail.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 194,
+  "name": "Steel Chain Mail",
+  "icon": "0194_Steel Chain Mail.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 195,
+  "name": "Adamantite Chain Mail",
+  "icon": "0195_Adamantite Chain Mail.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 196,
+  "name": "Burgens Chain Mail",
+  "icon": "0196_Burgens Chain Mail.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 197,
+  "name": "Mythinite Chain Mail",
+  "icon": "0197_Mythinite Chain Mail.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 198,
+  "name": "Deathen Chain Mail",
+  "icon": "0198_Deathen Chain Mail.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 199,
+  "name": "Bronze Plate Armor",
+  "icon": "0199_Bronze Plate Armor.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 200,
+  "name": "Ulsik Plate Armor",
+  "icon": "0200_Ulsik Plate Armor.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 201,
+  "name": "Iron Plate Armor",
+  "icon": "0201_Iron Plate Armor.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 202,
+  "name": "Steel Plate Armor",
+  "icon": "0202_Steel Plate Armor.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 203,
+  "name": "Adamantite Plate Armor",
+  "icon": "0203_Adamantite Plate Armor.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 204,
+  "name": "Mythinite Plate Armor",
+  "icon": "0204_Mythinite Plate Armor.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 205,
+  "name": "Deathen Plate Armor",
+  "icon": "0205_Deathen Plate Armor.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 206,
+  "name": "Battle Armor",
+  "icon": "0206_Battle Armor.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 208,
+  "name": "Armor of Light",
+  "icon": "0208_Armor of Light.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 209,
+  "name": "Wooden Shield",
+  "icon": "0209_Wooden Shield.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 210,
+  "name": "Bronze Shield",
+  "icon": "0210_Bronze Shield.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 211,
+  "name": "Iron Shield",
+  "icon": "0211_Iron Shield.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 212,
+  "name": "Steel Shield",
+  "icon": "0212_Steel Shield.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 213,
+  "name": "Lead Shield",
+  "icon": "0213_Lead Shield.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 214,
+  "name": "Bladed Shield",
+  "icon": "0214_Bladed Shield.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 215,
+  "name": "Adamantite Shield",
+  "icon": "0215_Adamantite Shield.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 216,
+  "name": "Shield of Defense",
+  "icon": "0216_Shield of Defense.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 217,
+  "name": "Mystic Shield",
+  "icon": "0217_Mystic Shield.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 218,
+  "name": "Mythinite Shield",
+  "icon": "0218_Mythinite Shield.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 219,
+  "name": "Deathen Shield",
+  "icon": "0219_Deathen Shield.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 220,
+  "name": "Leather Cap",
+  "icon": "0220_Leather Cap.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 221,
+  "name": "Padded Leather Cap",
+  "icon": "0221_Padded Leather Cap.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 222,
+  "name": "Cap of Defense",
+  "icon": "0222_Cap of Defense.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 223,
+  "name": "Magician's Cap",
+  "icon": "0223_Magician_s Cap.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 224,
+  "name": "Cap of Visions",
+  "icon": "0224_Cap of Visions.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 225,
+  "name": "Thief's Cap",
+  "icon": "0225_Thief_s Cap.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 226,
+  "name": "Cap of Protection",
+  "icon": "0226_Cap of Protection.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 227,
+  "name": "Cap of Death",
+  "icon": "0227_Cap of Death.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 228,
+  "name": "Lamurian Crown",
+  "icon": "0228_Lamurian Crown.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 230,
+  "name": "Copper Helm",
+  "icon": "0230_Copper Helm.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 231,
+  "name": "Bronze Helmet",
+  "icon": "0231_Bronze Helmet.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 232,
+  "name": "Iron Helmet",
+  "icon": "0232_Iron Helmet.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 233,
+  "name": "Steel Helmet",
+  "icon": "0233_Steel Helmet.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 234,
+  "name": "Helm of Blindness",
+  "icon": "0234_Helm of Blindness.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 235,
+  "name": "Ethereal Helm",
+  "icon": "0235_Ethereal Helm.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 236,
+  "name": "Adamantite Helmet",
+  "icon": "0236_Adamantite Helmet.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 237,
+  "name": "Helm of Ish'taria",
+  "icon": "0237_Helm of Ish_taria.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 238,
+  "name": "Helm of Vision",
+  "icon": "0238_Helm of Vision.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 239,
+  "name": "Paladin's Helm",
+  "icon": "0239_Paladin_s Helm.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 240,
+  "name": "Mythinite Helmet",
+  "icon": "0240_Mythinite Helmet.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 241,
+  "name": "Ninja's Hood",
+  "icon": "0241_Ninja_s Hood.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 242,
+  "name": "Magician's Helm",
+  "icon": "0242_Magician_s Helm.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 243,
+  "name": "Helmet of Wisdom",
+  "icon": "0243_Helmet of Wisdom.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 244,
+  "name": "Helm of Power",
+  "icon": "0244_Helm of Power.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 246,
+  "name": "Leather Gloves",
+  "icon": "0246_Leather Gloves.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 247,
+  "name": "Gloves of the Blackguard",
+  "icon": "0247_Gloves of the Blackguard.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 248,
+  "name": "Nugena Gloves",
+  "icon": "0248_Nugena Gloves.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 249,
+  "name": "Gloves of Strength",
+  "icon": "0249_Gloves of Strength.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 250,
+  "name": "Thief's Gloves",
+  "icon": "0250_Thief_s Gloves.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 251,
+  "name": "Master's Gloves",
+  "icon": "0251_Master_s Gloves.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 252,
+  "name": "Gloves of Might",
+  "icon": "0252_Gloves of Might.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 253,
+  "name": "Gloves of Power",
+  "icon": "0253_Gloves of Power.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 254,
+  "name": "Gloves of Shimmering Death",
+  "icon": "0254_Gloves of Shimmering Death.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 255,
+  "name": "Gloves of Death",
+  "icon": "0255_Gloves of Death.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 256,
+  "name": "Deathen Gloves",
+  "icon": "0256_Deathen Gloves.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 257,
+  "name": "Lethal Gauntlets",
+  "icon": "0257_Lethal Gauntlets.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 258,
+  "name": "Nugena Gauntlets",
+  "icon": "0258_Nugena Gauntlets.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 259,
+  "name": "Gauntlets of Fumbling",
+  "icon": "0259_Gauntlets of Fumbling.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 260,
+  "name": "Iron Gauntlets",
+  "icon": "0260_Iron Gauntlets.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 261,
+  "name": "Steel Gauntlets",
+  "icon": "0261_Steel Gauntlets.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 262,
+  "name": "Nymphlets",
+  "icon": "0262_Nymphlets.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 263,
+  "name": "Gauntlets of Might",
+  "icon": "0263_Gauntlets of Might.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 264,
+  "name": "Gauntlets of Power",
+  "icon": "0264_Gauntlets of Power.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 265,
+  "name": "Mythinite Gauntlets",
+  "icon": "0265_Mythinite Gauntlets.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 266,
+  "name": "Gauntlets of Slaying",
+  "icon": "0266_Gauntlets of Slaying.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 267,
+  "name": "Gauntlets of Burning Fury",
+  "icon": "0267_Gauntlets of Burning Fury.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 268,
+  "name": "Cloth Cloak",
+  "icon": "0268_Cloth Cloak.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 269,
+  "name": "Cloak of Night",
+  "icon": "0269_Cloak of Night.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 270,
+  "name": "Brown Cloak",
+  "icon": "0270_Brown Cloak.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 271,
+  "name": "Robe of Insight",
+  "icon": "0271_Robe of Insight.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 272,
+  "name": "Robe of Remorse",
+  "icon": "0272_Robe of Remorse.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 273,
+  "name": "White Cloak",
+  "icon": "0273_White Cloak.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 274,
+  "name": "Cloak of Invisibility",
+  "icon": "0274_Cloak of Invisibility.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 275,
+  "name": "Black Cloak",
+  "icon": "0275_Black Cloak.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 276,
+  "name": "Cloak of the Snakes",
+  "icon": "0276_Cloak of the Snakes.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 277,
+  "name": "Grey Cloak",
+  "icon": "0277_Grey Cloak.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 278,
+  "name": "Silver Cloak",
+  "icon": "0278_Silver Cloak.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 279,
+  "name": "Robe of Kings",
+  "icon": "0279_Robe of Kings.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 280,
+  "name": "Cloak of the Gods",
+  "icon": "0280_Cloak of the Gods.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 281,
+  "name": "Bronze Bracers",
+  "icon": "0281_Bronze Bracers.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 282,
+  "name": "Iron Bracers",
+  "icon": "0282_Iron Bracers.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 283,
+  "name": "Steel Bracers",
+  "icon": "0283_Steel Bracers.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 284,
+  "name": "Twisted Bracers",
+  "icon": "0284_Twisted Bracers.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 285,
+  "name": "Lead Bracers",
+  "icon": "0285_Lead Bracers.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 286,
+  "name": "Bracers of Strength",
+  "icon": "0286_Bracers of Strength.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 287,
+  "name": "Elven Bracers",
+  "icon": "0287_Elven Bracers.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 288,
+  "name": "Bracers of Might",
+  "icon": "0288_Bracers of Might.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 289,
+  "name": "Bracers of War",
+  "icon": "0289_Bracers of War.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 290,
+  "name": "Dorlan's Sash",
+  "icon": "0290_Dorlan_s Sash.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 291,
+  "name": "Sash of Shades",
+  "icon": "0291_Sash of Shades.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 292,
+  "name": "Dragon Sash",
+  "icon": "0292_Dragon Sash.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 293,
+  "name": "Static Sash",
+  "icon": "0293_Static Sash.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 294,
+  "name": "Sash of Flames",
+  "icon": "0294_Sash of Flames.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 295,
+  "name": "Sarin's Sash",
+  "icon": "0295_Sarin_s Sash.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 296,
+  "name": "Leather Girdle",
+  "icon": "0296_Leather Girdle.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 297,
+  "name": "Old Belt",
+  "icon": "0297_Old Belt.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 298,
+  "name": "Girdle of Strength",
+  "icon": "0298_Girdle of Strength.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 299,
+  "name": "Trolls Girdle",
+  "icon": "0299_Trolls Girdle.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 300,
+  "name": "Girdle of Might",
+  "icon": "0300_Girdle of Might.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 301,
+  "name": "Girdle of Power",
+  "icon": "0301_Girdle of Power.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 302,
+  "name": "Girdle of Giant Strength",
+  "icon": "0302_Girdle of Giant Strength.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 303,
+  "name": "Girdle of Aggression",
+  "icon": "0303_Girdle of Aggression.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 304,
+  "name": "Leather Boots",
+  "icon": "0304_Leather Boots.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 305,
+  "name": "Boots of Lethargy",
+  "icon": "0305_Boots of Lethargy.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 306,
+  "name": "Boots of Swiftness",
+  "icon": "0306_Boots of Swiftness.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 307,
+  "name": "Boots of Evading",
+  "icon": "0307_Boots of Evading.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 308,
+  "name": "Boots of Stealth",
+  "icon": "0308_Boots of Stealth.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 309,
+  "name": "Boots of Levitation",
+  "icon": "0309_Boots of Levitation.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 310,
+  "name": "Boots of Agility",
+  "icon": "0310_Boots of Agility.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 311,
+  "name": "Boots of Traveling",
+  "icon": "0311_Boots of Traveling.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 312,
+  "name": "Magic Wellies",
+  "icon": "0312_Magic Wellies.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 313,
+  "name": "Ring of Power",
+  "icon": "0313_Ring of Power.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 314,
+  "name": "Shimmering Ring",
+  "icon": "0314_Shimmering Ring.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 315,
+  "name": "Ring of Despair",
+  "icon": "0315_Ring of Despair.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 316,
+  "name": "Ring of Brightness",
+  "icon": "0316_Ring of Brightness.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 317,
+  "name": "Ring of Traps",
+  "icon": "0317_Ring of Traps.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 318,
+  "name": "Ring of Venom",
+  "icon": "0318_Ring of Venom.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 319,
+  "name": "Ring of Breathing",
+  "icon": "0319_Ring of Breathing.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 320,
+  "name": "Ring of Protection",
+  "icon": "0320_Ring of Protection.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 321,
+  "name": "Ring of Levitation",
+  "icon": "0321_Ring of Levitation.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 322,
+  "name": "Ring of Entry",
+  "icon": "0322_Ring of Entry.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 323,
+  "name": "Ring of Elven Magic",
+  "icon": "0323_Ring of Elven Magic.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 324,
+  "name": "Ring of Disruption",
+  "icon": "0324_Ring of Disruption.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 325,
+  "name": "Ring of Entrapment",
+  "icon": "0325_Ring of Entrapment.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 326,
+  "name": "Ring of Flames",
+  "icon": "0326_Ring of Flames.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 327,
+  "name": "Ring of Sundering",
+  "icon": "0327_Ring of Sundering.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 328,
+  "name": "Ring of Souls",
+  "icon": "0328_Ring of Souls.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 329,
+  "name": "Ring of Fire",
+  "icon": "0329_Ring of Fire.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 330,
+  "name": "Ring of Unlocking",
+  "icon": "0330_Ring of Unlocking.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 331,
+  "name": "Ring of Healing",
+  "icon": "0331_Ring of Healing.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 332,
+  "name": "Ring of Frost",
+  "icon": "0332_Ring of Frost.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 333,
+  "name": "Ring of Ice",
+  "icon": "0333_Ring of Ice.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 334,
+  "name": "Ring of Invisibility",
+  "icon": "0334_Ring of Invisibility.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 335,
+  "name": "Ring of Teleportation",
+  "icon": "0335_Ring of Teleportation.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 336,
+  "name": "Ring of Death",
+  "icon": "0336_Ring of Death.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 337,
+  "name": "Ring of Myrrn",
+  "icon": "0337_Ring of Myrrn.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 338,
+  "name": "Ring of Revelation",
+  "icon": "0338_Ring of Revelation.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 339,
+  "name": "Ring of Transportation",
+  "icon": "0339_Ring of Transportation.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 340,
+  "name": "Ring of Nardun",
+  "icon": "0340_Ring of Nardun.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 341,
+  "name": "Ring of Recuperation",
+  "icon": "0341_Ring of Recuperation.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 342,
+  "name": "Ring of Defending",
+  "icon": "0342_Ring of Defending.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 343,
+  "name": "Lamurian Ring",
+  "icon": "0343_Lamurian Ring.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 344,
+  "name": "Ring of Wonder",
+  "icon": "0344_Ring of Wonder.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 345,
+  "name": "Ring of Bedazzlement",
+  "icon": "0345_Ring of Bedazzlement.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 346,
+  "name": "Emperor Ring",
+  "icon": "0346_Emperor Ring.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 347,
+  "name": "Empress Ring",
+  "icon": "0347_Empress Ring.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 348,
+  "name": "Amulet of Projection",
+  "icon": "0348_Amulet of Projection.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 349,
+  "name": "Amulet of Ultravision",
+  "icon": "0349_Amulet of Ultravision.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 350,
+  "name": "Amulet of Life",
+  "icon": "0350_Amulet of Life.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 351,
+  "name": "Amulet of Flames",
+  "icon": "0351_Amulet of Flames.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 352,
+  "name": "Amulet of the Drakul",
+  "icon": "0352_Amulet of the Drakul.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 353,
+  "name": "Amulet of Health",
+  "icon": "0353_Amulet of Health.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 354,
+  "name": "Amulet of Infravision",
+  "icon": "0354_Amulet of Infravision.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 355,
+  "name": "Artisan's Amulet",
+  "icon": "0355_Artisan_s Amulet.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 356,
+  "name": "Warrior's Amulet",
+  "icon": "0356_Warrior_s Amulet.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 357,
+  "name": "Amulet of Deceit",
+  "icon": "0357_Amulet of Deceit.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 358,
+  "name": "Amulet of Dragons",
+  "icon": "0358_Amulet of Dragons.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 359,
+  "name": "Warlock's Amulet",
+  "icon": "0359_Warlock_s Amulet.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 360,
+  "name": "Lamurian Amulet",
+  "icon": "0360_Lamurian Amulet.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 361,
+  "name": "Amulet of the Elements",
+  "icon": "0361_Amulet of the Elements.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 362,
+  "name": "Amulet of Jenal",
+  "icon": "0362_Amulet of Jenal.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 363,
+  "name": "Pendragon",
+  "icon": "0363_Pendragon.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 365,
+  "name": "Potion of Intelligence",
+  "icon": "0365_Potion of Intelligence.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 366,
+  "name": "Potion of Leadership",
+  "icon": "0366_Potion of Leadership.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 367,
+  "name": "Potion of Insight",
+  "icon": "0367_Potion of Insight.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 368,
+  "name": "Potion of Might",
+  "icon": "0368_Potion of Might.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 369,
+  "name": "Potion of Fitness",
+  "icon": "0369_Potion of Fitness.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 370,
+  "name": "Potion of Agility",
+  "icon": "0370_Potion of Agility.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 371,
+  "name": "Potion of Invisibility",
+  "icon": "0371_Potion of Invisibility.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 372,
+  "name": "Potion of Sight",
+  "icon": "0372_Potion of Sight.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 373,
+  "name": "Mystic Potion",
+  "icon": "0373_Mystic Potion.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 374,
+  "name": "Dragon's Water",
+  "icon": "0374_Dragon_s Water.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 375,
+  "name": "Salve of Health",
+  "icon": "0375_Salve of Health.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 376,
+  "name": "Potion of Curing",
+  "icon": "0376_Potion of Curing.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 377,
+  "name": "Potion of Healing",
+  "icon": "0377_Potion of Healing.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 378,
+  "name": "Potion of Flight",
+  "icon": "0378_Potion of Flight.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 379,
+  "name": "Potion of Movement",
+  "icon": "0379_Potion of Movement.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 380,
+  "name": "Potion of Netamu",
+  "icon": "0380_Potion of Netamu.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 381,
+  "name": "Potion of Nevamu",
+  "icon": "0381_Potion of Nevamu.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 382,
+  "name": "Potion of Nesamu",
+  "icon": "0382_Potion of Nesamu.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 383,
+  "name": "Potion of Negamu",
+  "icon": "0383_Potion of Negamu.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 384,
+  "name": "Potion of Nemamu",
+  "icon": "0384_Potion of Nemamu.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 385,
+  "name": "Potion of Youth",
+  "icon": "0385_Potion of Youth.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 386,
+  "name": "Potion of Frogs",
+  "icon": "0386_Potion of Frogs.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 387,
+  "name": "Aard of Being",
+  "icon": "0387_Aard of Being.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 388,
+  "name": "Elixir of Restoration",
+  "icon": "0388_Elixir of Restoration.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 389,
+  "name": "Elixir of Fate",
+  "icon": "0389_Elixir of Fate.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 390,
+  "name": "Blood of Ages",
+  "icon": "0390_Blood of Ages.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 391,
+  "name": "Elven Wine",
+  "icon": "0391_Elven Wine.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 392,
+  "name": "Scroll of Spells",
+  "icon": "0392_Scroll of Spells.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 393,
+  "name": "Scroll of Negrun",
+  "icon": "0393_Scroll of Negrun.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 394,
+  "name": "Scroll of Sumsae",
+  "icon": "0394_Scroll of Sumsae.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 395,
+  "name": "Scroll of Ketran",
+  "icon": "0395_Scroll of Ketran.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 396,
+  "name": "Scroll of Nimeon",
+  "icon": "0396_Scroll of Nimeon.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 397,
+  "name": "Scroll of Hathron",
+  "icon": "0397_Scroll of Hathron.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 398,
+  "name": "Scroll of Gorron",
+  "icon": "0398_Scroll of Gorron.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 399,
+  "name": "Scroll of Kanji",
+  "icon": "0399_Scroll of Kanji.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 400,
+  "name": "Scroll of Mallart",
+  "icon": "0400_Scroll of Mallart.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 401,
+  "name": "Scroll of Norgus",
+  "icon": "0401_Scroll of Norgus.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 402,
+  "name": "Scroll of Nantasu",
+  "icon": "0402_Scroll of Nantasu.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 403,
+  "name": "Scroll of Control",
+  "icon": "0403_Scroll of Control.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 404,
+  "name": "Scroll of She'tal",
+  "icon": "0404_Scroll of She_tal.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 405,
+  "name": "Scroll of Identification",
+  "icon": "0405_Scroll of Identification.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 406,
+  "name": "Scroll of Summoning",
+  "icon": "0406_Scroll of Summoning.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 407,
+  "name": "Tome of Insight",
+  "icon": "0407_Tome of Insight.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 408,
+  "name": "Tome of Endurance",
+  "icon": "0408_Tome of Endurance.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 409,
+  "name": "Tome of Might",
+  "icon": "0409_Tome of Might.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 410,
+  "name": "Tome of Learning",
+  "icon": "0410_Tome of Learning.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 411,
+  "name": "Tome of Agility",
+  "icon": "0411_Tome of Agility.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 412,
+  "name": "Tome of Leadership",
+  "icon": "0412_Tome of Leadership.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 413,
+  "name": "Tome of Lies",
+  "icon": "0413_Tome of Lies.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 414,
+  "name": "Tome of Binding",
+  "icon": "0414_Tome of Binding.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 415,
+  "name": "Tome of Detachment",
+  "icon": "0415_Tome of Detachment.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 416,
+  "name": "Tome of Spells",
+  "icon": "0416_Tome of Spells.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 417,
+  "name": "Dust of Healing",
+  "icon": "0417_Dust of Healing.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 418,
+  "name": "Dust of Locating",
+  "icon": "0418_Dust of Locating.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 419,
+  "name": "Dust of Life",
+  "icon": "0419_Dust of Life.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 420,
+  "name": "Dust of Opening",
+  "icon": "0420_Dust of Opening.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 421,
+  "name": "Magical Dust",
+  "icon": "0421_Magical Dust.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 422,
+  "name": "Glyph of Morkal Projection",
+  "icon": "0422_Glyph of Morkal Projection.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 423,
+  "name": "Crystal of Healing",
+  "icon": "0423_Crystal of Healing.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 424,
+  "name": "Crystal of Mysticism",
+  "icon": "0424_Crystal of Mysticism.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 425,
+  "name": "Gem of Venom",
+  "icon": "0425_Gem of Venom.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 426,
+  "name": "Crystal of Chaos",
+  "icon": "0426_Crystal of Chaos.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 427,
+  "name": "Gem of Healing",
+  "icon": "0427_Gem of Healing.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 428,
+  "name": "Crystal of Fire",
+  "icon": "0428_Crystal of Fire.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 429,
+  "name": "Crystal of Frost",
+  "icon": "0429_Crystal of Frost.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 430,
+  "name": "Crystal of Control",
+  "icon": "0430_Crystal of Control.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 431,
+  "name": "Gem of Restoration",
+  "icon": "0431_Gem of Restoration.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 432,
+  "name": "Crystal of Flesh",
+  "icon": "0432_Crystal of Flesh.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 433,
+  "name": "Gem of Putrefaction",
+  "icon": "0433_Gem of Putrefaction.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 434,
+  "name": "Rod of Entrapment",
+  "icon": "0434_Rod of Entrapment.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 435,
+  "name": "Rod of Passage",
+  "icon": "0435_Rod of Passage.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 436,
+  "name": "Rod of Flames",
+  "icon": "0436_Rod of Flames.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 437,
+  "name": "Rod of Healing",
+  "icon": "0437_Rod of Healing.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 438,
+  "name": "Rod of Freezing",
+  "icon": "0438_Rod of Freezing.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 439,
+  "name": "Rod of Power",
+  "icon": "0439_Rod of Power.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 440,
+  "name": "Rod of Hardness",
+  "icon": "0440_Rod of Hardness.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 441,
+  "name": "Rod of Locating",
+  "icon": "0441_Rod of Locating.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 442,
+  "name": "Rod of Lightning",
+  "icon": "0442_Rod of Lightning.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 443,
+  "name": "Rod of Darkness",
+  "icon": "0443_Rod of Darkness.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 444,
+  "name": "Rod of Binding",
+  "icon": "0444_Rod of Binding.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 445,
+  "name": "Rod of Ultimate Power",
+  "icon": "0445_Rod of Ultimate Power.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 446,
+  "name": "Rod of Secret Places",
+  "icon": "0446_Rod of Secret Places.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 447,
+  "name": "Rod of Mapping",
+  "icon": "0447_Rod of Mapping.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 448,
+  "name": "Caduceus",
+  "icon": "0448_Caduceus.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 449,
+  "name": "Lamurian Shock Lance",
+  "icon": "0449_Lamurian Shock Lance.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 450,
+  "name": "Stone of Jenal",
+  "icon": "0450_Stone of Jenal.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 451,
+  "name": "Glowing Rock",
+  "icon": "0451_Glowing Rock.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 452,
+  "name": "Lodestone",
+  "icon": "0452_Lodestone.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 453,
+  "name": "Scarab of Protection",
+  "icon": "0453_Scarab of Protection.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 454,
+  "name": "Flame Stone",
+  "icon": "0454_Flame Stone.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 455,
+  "name": "Scarab of Pain",
+  "icon": "0455_Scarab of Pain.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 456,
+  "name": "Mythinite Ore",
+  "icon": "0456_Mythinite Ore.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 457,
+  "name": "Scarab of Defense",
+  "icon": "0457_Scarab of Defense.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 458,
+  "name": "Pure Mythinite",
+  "icon": "0458_Pure Mythinite.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 459,
+  "name": "Scarab of Life",
+  "icon": "0459_Scarab of Life.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 460,
+  "name": "Bells of Kwalish",
+  "icon": "0460_Bells of Kwalish.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 461,
+  "name": "Sphere of Seeking",
+  "icon": "0461_Sphere of Seeking.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 462,
+  "name": "Orb of Life Domination",
+  "icon": "0462_Orb of Life Domination.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 463,
+  "name": "Sphere of Dislocation",
+  "icon": "0463_Sphere of Dislocation.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 464,
+  "name": "Sphere of Doom",
+  "icon": "0464_Sphere of Doom.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 465,
+  "name": "Sphere of Flames",
+  "icon": "0465_Sphere of Flames.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 466,
+  "name": "Sphere of Frost",
+  "icon": "0466_Sphere of Frost.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 467,
+  "name": "Sphere of Harm",
+  "icon": "0467_Sphere of Harm.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 468,
+  "name": "Sphere of Healing",
+  "icon": "0468_Sphere of Healing.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 469,
+  "name": "Sphere of Rulership",
+  "icon": "0469_Sphere of Rulership.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 470,
+  "name": "Sphere of Thunder",
+  "icon": "0470_Sphere of Thunder.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 471,
+  "name": "Crystal Ball",
+  "icon": "0471_Crystal Ball.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 472,
+  "name": "Cube of Spectres",
+  "icon": "0472_Cube of Spectres.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 473,
+  "name": "Lightning Cube",
+  "icon": "0473_Lightning Cube.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 474,
+  "name": "Cube of Teleporting",
+  "icon": "0474_Cube of Teleporting.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 475,
+  "name": "Cube of Restoration",
+  "icon": "0475_Cube of Restoration.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 476,
+  "name": "Cube of Spirits",
+  "icon": "0476_Cube of Spirits.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 477,
+  "name": "Cube of Bolts",
+  "icon": "0477_Cube of Bolts.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 478,
+  "name": "Cube of Portals",
+  "icon": "0478_Cube of Portals.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 479,
+  "name": "Cube of Rejuvination",
+  "icon": "0479_Cube of Rejuvination.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 480,
+  "name": "Cube of Freezing",
+  "icon": "0480_Cube of Freezing.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 481,
+  "name": "Cube of Flames",
+  "icon": "0481_Cube of Flames.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 482,
+  "name": "Cube of Draining",
+  "icon": "0482_Cube of Draining.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 483,
+  "name": "Cube of Death",
+  "icon": "0483_Cube of Death.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 484,
+  "name": "Cube of Domination",
+  "icon": "0484_Cube of Domination.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 485,
+  "name": "Cube of Bitter Cold",
+  "icon": "0485_Cube of Bitter Cold.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 486,
+  "name": "Cube of Eternal Fire",
+  "icon": "0486_Cube of Eternal Fire.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 487,
+  "name": "Cube of Degradation",
+  "icon": "0487_Cube of Degradation.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 488,
+  "name": "Cube of Demise",
+  "icon": "0488_Cube of Demise.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 489,
+  "name": "Cube of Dominance",
+  "icon": "0489_Cube of Dominance.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 490,
+  "name": "Cube of Souls",
+  "icon": "0490_Cube of Souls.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 491,
+  "name": "Key of Opening",
+  "icon": "0491_Key of Opening.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 492,
+  "name": "Dalyn's Smile",
+  "icon": "0492_Dalyn_s Smile.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 493,
+  "name": "Unicorn Horn",
+  "icon": "0493_Unicorn Horn.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 494,
+  "name": "Slaver's Whip",
+  "icon": "0494_Slaver_s Whip.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 495,
+  "name": "Dalyn's Grin",
+  "icon": "0495_Dalyn_s Grin.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 496,
+  "name": "Mordin Glyph",
+  "icon": "0496_Mordin Glyph.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 497,
+  "name": "Dalyn's Laugh",
+  "icon": "0497_Dalyn_s Laugh.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 498,
+  "name": "Erik's +1 Crayons",
+  "icon": "0498_Erik_s _1 Crayons.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 499,
+  "name": "Skeleton Key",
+  "icon": "0499_Skeleton Key.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 500,
+  "name": "Dalyn's Tear",
+  "icon": "0500_Dalyn_s Tear.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 501,
+  "name": "Dalyn's Groan",
+  "icon": "0501_Dalyn_s Groan.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 502,
+  "name": "Dalyn's Last Laugh",
+  "icon": "0502_Dalyn_s Last Laugh.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 503,
+  "name": "Orb of DragonKind",
+  "icon": "0503_Orb of DragonKind.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 504,
+  "name": "Journeyman's Key",
+  "icon": "0504_Journeyman_s Key.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 505,
+  "name": "Statue of Ge'tuk",
+  "icon": "0505_Statue of Ge_tuk.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 506,
+  "name": "Holy Beads",
+  "icon": "0506_Holy Beads.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 507,
+  "name": "Explorer's Guild Floor Plans",
+  "icon": "0507_Explorer_s Guild Floor Plans.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 508,
+  "name": "Paladin's Guild Blueprints",
+  "icon": "0508_Paladin_s Guild Blueprints.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 509,
+  "name": "Ancient Scrolls of Discovery",
+  "icon": "0509_Ancient Scrolls of Discovery.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 510,
+  "name": "Thief's Chest",
+  "icon": "0510_Thief_s Chest.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 511,
+  "name": "Giant Badger Skull",
+  "icon": "0511_Giant Badger Skull.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 512,
+  "name": "Sacred Scroll of the Magi",
+  "icon": "0512_Sacred Scroll of the Magi.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 513,
+  "name": "Sacred Scroll of Wizardry",
+  "icon": "0513_Sacred Scroll of Wizardry.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 514,
+  "name": "Remains of Patrak",
+  "icon": "0514_Remains of Patrak.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 515,
+  "name": "Holy Cross of Enlightenment",
+  "icon": "0515_Holy Cross of Enlightenment.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 516,
+  "name": "Swamp Key",
+  "icon": "0516_Swamp Key.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 517,
+  "name": "Mengu Bone",
+  "icon": "0517_Mengu Bone.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 518,
+  "name": "Parchment of Victims",
+  "icon": "0518_Parchment of Victims.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 519,
+  "name": "Note",
+  "icon": "0519_Note.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 520,
+  "name": "Diamond of Gernali",
+  "icon": "0520_Diamond of Gernali.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 521,
+  "name": "Goblin Lord's Head",
+  "icon": "0521_Goblin Lord_s Head.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 522,
+  "name": "Lead Murderer's Head",
+  "icon": "0522_Lead Murderer_s Head.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 523,
+  "name": "Medusa's Head",
+  "icon": "0523_Medusa_s Head.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 524,
+  "name": "Decklin's Map",
+  "icon": "0524_Decklin_s Map.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 525,
+  "name": "Hellflower Stamens",
+  "icon": "0525_Hellflower Stamens.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 526,
+  "name": "Ball and Chain",
+  "icon": "0526_Ball and Chain.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 527,
+  "name": "Ant Eggs",
+  "icon": "0527_Ant Eggs.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 528,
+  "name": "Pair of Dice",
+  "icon": "0528_Pair of Dice.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 529,
+  "name": "Tim's Lead Weights",
+  "icon": "0529_Tim_s Lead Weights.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 530,
+  "name": "Dalyn's Smirk",
+  "icon": "0530_Dalyn_s Smirk.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 531,
+  "name": "Red Flag",
+  "icon": "0531_Red Flag.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 532,
+  "name": "Derf's Toe Lint",
+  "icon": "0532_Derf_s Toe Lint.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 533,
+  "name": "Blessing of Morash",
+  "icon": "0533_Blessing of Morash.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 534,
+  "name": "Curse of Morash",
+  "icon": "0534_Curse of Morash.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 535,
+  "name": "GoG Pass",
+  "icon": "0535_GoG Pass.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 536,
+  "name": "Nondescript Key",
+  "icon": "0536_Nondescript Key.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 537,
+  "name": "Charm Bracelet",
+  "icon": "0537_Charm Bracelet.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 538,
+  "name": "Obsidian Carving",
+  "icon": "0538_Obsidian Carving.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 539,
+  "name": "Maruk's Map",
+  "icon": "0539_Maruk_s Map.png",
+  "size": [
+   127,
+   127
+  ]
+ },
+ {
+  "id": 540,
+  "name": "Crest of the Artisan",
+  "icon": "0540_Crest of the Artisan.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 541,
+  "name": "Crest of the Warrior",
+  "icon": "0541_Crest of the Warrior.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 542,
+  "name": "Crest of the Paladin",
+  "icon": "0542_Crest of the Paladin.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 543,
+  "name": "Crest of the Ninja",
+  "icon": "0543_Crest of the Ninja.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 544,
+  "name": "Crest of the Villain",
+  "icon": "0544_Crest of the Villain.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 545,
+  "name": "Crest of the Explorer",
+  "icon": "0545_Crest of the Explorer.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 546,
+  "name": "Crest of the Thief",
+  "icon": "0546_Crest of the Thief.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 547,
+  "name": "Crest of the Barbarian",
+  "icon": "0547_Crest of the Barbarian.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 548,
+  "name": "Crest of the Magi",
+  "icon": "0548_Crest of the Magi.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 549,
+  "name": "Crest of the Sorcerer",
+  "icon": "0549_Crest of the Sorcerer.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 550,
+  "name": "Crest of the Warlock",
+  "icon": "0550_Crest of the Warlock.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 551,
+  "name": "Crest of the Cleric",
+  "icon": "0551_Crest of the Cleric.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 552,
+  "name": "Crest of GoG",
+  "icon": "0552_Crest of GoG.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 553,
+  "name": "Treatise of Darkness",
+  "icon": "0553_Treatise of Darkness.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 554,
+  "name": "Treatise of Draining",
+  "icon": "0554_Treatise of Draining.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 555,
+  "name": "Treatise of Withering",
+  "icon": "0555_Treatise of Withering.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 556,
+  "name": "Libram of Hidden Places",
+  "icon": "0556_Libram of Hidden Places.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 557,
+  "name": "Treatise of Shattering Spirits",
+  "icon": "0557_Treatise of Shattering Spirits.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 558,
+  "name": "Treatise of Silence",
+  "icon": "0558_Treatise of Silence.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 559,
+  "name": "Treatise of Neurosis",
+  "icon": "0559_Treatise of Neurosis.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 560,
+  "name": "Treatise of Healing",
+  "icon": "0560_Treatise of Healing.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 561,
+  "name": "Libram of Magic",
+  "icon": "0561_Libram of Magic.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 562,
+  "name": "Codex of Foreknowledge",
+  "icon": "0562_Codex of Foreknowledge.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 563,
+  "name": "Codex of the Mind",
+  "icon": "0563_Codex of the Mind.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 564,
+  "name": "Codex of Electricity",
+  "icon": "0564_Codex of Electricity.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 565,
+  "name": "Codex of the Elements",
+  "icon": "0565_Codex of the Elements.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 566,
+  "name": "Codex of Magical Locks",
+  "icon": "0566_Codex of Magical Locks.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 567,
+  "name": "Libram of Acid",
+  "icon": "0567_Libram of Acid.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 568,
+  "name": "Treatise of Displacement",
+  "icon": "0568_Treatise of Displacement.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 569,
+  "name": "Codex of Fury",
+  "icon": "0569_Codex of Fury.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 570,
+  "name": "Codex of Discharging",
+  "icon": "0570_Codex of Discharging.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 571,
+  "name": "Codex of Fatality",
+  "icon": "0571_Codex of Fatality.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 572,
+  "name": "Codex of Dragonkind",
+  "icon": "0572_Codex of Dragonkind.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 573,
+  "name": "Codex of Life",
+  "icon": "0573_Codex of Life.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 574,
+  "name": "Codex of Restoration",
+  "icon": "0574_Codex of Restoration.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 575,
+  "name": "Treatise of Spiritlessness",
+  "icon": "0575_Treatise of Spiritlessness.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 576,
+  "name": "Treatise of Mucus",
+  "icon": "0576_Treatise of Mucus.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 577,
+  "name": "Treatise of Transportation",
+  "icon": "0577_Treatise of Transportation.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 578,
+  "name": "Codex of Freezing",
+  "icon": "0578_Codex of Freezing.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 579,
+  "name": "Codex of Stoning",
+  "icon": "0579_Codex of Stoning.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 580,
+  "name": "Codex of Dessertion",
+  "icon": "0580_Codex of Dessertion.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 581,
+  "name": "Codex of Demons",
+  "icon": "0581_Codex of Demons.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 582,
+  "name": "Codex of Devils",
+  "icon": "0582_Codex of Devils.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 583,
+  "name": "Codex of Bipeds",
+  "icon": "0583_Codex of Bipeds.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 584,
+  "name": "Codex of Curing",
+  "icon": "0584_Codex of Curing.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 585,
+  "name": "Codex of Revival",
+  "icon": "0585_Codex of Revival.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 586,
+  "name": "Codex of Healing",
+  "icon": "0586_Codex of Healing.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 587,
+  "name": "Codex of Levitation",
+  "icon": "0587_Codex of Levitation.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 588,
+  "name": "Codex of Abolishment",
+  "icon": "0588_Codex of Abolishment.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 589,
+  "name": "Codex of Youth",
+  "icon": "0589_Codex of Youth.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 590,
+  "name": "Codex of Illusion",
+  "icon": "0590_Codex of Illusion.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 591,
+  "name": "Codex of Enemies",
+  "icon": "0591_Codex of Enemies.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 592,
+  "name": "Codex of Protection",
+  "icon": "0592_Codex of Protection.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 593,
+  "name": "Treatise of Dark Power",
+  "icon": "0593_Treatise of Dark Power.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 594,
+  "name": "Codex of the Dead",
+  "icon": "0594_Codex of the Dead.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 595,
+  "name": "Treatise of Hell",
+  "icon": "0595_Treatise of Hell.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 596,
+  "name": "Codex of Flames",
+  "icon": "0596_Codex of Flames.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 597,
+  "name": "Codex of Darkness",
+  "icon": "0597_Codex of Darkness.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 598,
+  "name": "Codex of Kings",
+  "icon": "0598_Codex of Kings.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 599,
+  "name": "Treatise of Death Drain",
+  "icon": "0599_Treatise of Death Drain.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 600,
+  "name": "Treatise of Ripping Death",
+  "icon": "0600_Treatise of Ripping Death.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 601,
+  "name": "Treatise of Restoration",
+  "icon": "0601_Treatise of Restoration.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 602,
+  "name": "Grimoire of Manipulation",
+  "icon": "0602_Grimoire of Manipulation.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 603,
+  "name": "Grimoire of Striking",
+  "icon": "0603_Grimoire of Striking.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 604,
+  "name": "Grimoire of Artifacts",
+  "icon": "0604_Grimoire of Artifacts.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 605,
+  "name": "Treatise of Soul Withering",
+  "icon": "0605_Treatise of Soul Withering.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 607,
+  "name": "Treatise of Teleportation",
+  "icon": "0607_Treatise of Teleportation.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 609,
+  "name": "Grimoire of Incineration",
+  "icon": "0609_Grimoire of Incineration.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 611,
+  "name": "Grimoire of Deathly Chills",
+  "icon": "0611_Grimoire of Deathly Chills.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 613,
+  "name": "Grimoire of Doom",
+  "icon": "0613_Grimoire of Doom.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 615,
+  "name": "Grimoire of Death",
+  "icon": "0615_Grimoire of Death.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 617,
+  "name": "Grimoire of Paralyzation",
+  "icon": "0617_Grimoire of Paralyzation.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 619,
+  "name": "Grimoire of Souls",
+  "icon": "0619_Grimoire of Souls.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 621,
+  "name": "Grimoire of Domination",
+  "icon": "0621_Grimoire of Domination.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 623,
+  "name": "Grimoire of Light",
+  "icon": "0623_Grimoire of Light.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 625,
+  "name": "Grimoire of Transportation",
+  "icon": "0625_Grimoire of Transportation.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 627,
+  "name": "Grimoire of Portals",
+  "icon": "0627_Grimoire of Portals.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 629,
+  "name": "Grimoire of Looting",
+  "icon": "0629_Grimoire of Looting.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 631,
+  "name": "Treatise of Domination",
+  "icon": "0631_Treatise of Domination.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 632,
+  "name": "Treatise of Annihilation",
+  "icon": "0632_Treatise of Annihilation.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 633,
+  "name": "Grimoire of Mortality",
+  "icon": "0633_Grimoire of Mortality.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 634,
+  "name": "Grimoire of Retrieval",
+  "icon": "0634_Grimoire of Retrieval.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 635,
+  "name": "Treatise of Souls",
+  "icon": "0635_Treatise of Souls.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 636,
+  "name": "Grimoire of Imprisonment",
+  "icon": "0636_Grimoire of Imprisonment.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 637,
+  "name": "Grimoire of Inclement Weather",
+  "icon": "0637_Grimoire of Inclement Weather.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 638,
+  "name": "Grimoire of Climate Control",
+  "icon": "0638_Grimoire of Climate Control.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 639,
+  "name": "The Book of Closure",
+  "icon": "0639_The Book of Closure.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 640,
+  "name": "Grimoire of Telekinesis",
+  "icon": "0640_Grimoire of Telekinesis.png",
+  "size": [
+   126,
+   125
+  ]
+ },
+ {
+  "id": 641,
+  "name": "Codex of Ascension",
+  "icon": "0641_Codex of Ascension.png",
+  "size": [
+   125,
+   125
+  ]
+ },
+ {
+  "id": 642,
+  "name": "History of the Empire",
+  "icon": "0642_History of the Empire.png",
+  "size": [
+   125,
+   125
+  ]
+ }
+]
